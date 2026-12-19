@@ -4,7 +4,7 @@ Interactive one-page tour of a fictional Paris bakery. The experience combines a
 
 ## Preview
 
-![Maison Levain bakery plan](https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261217_031553_d9444395-c390-43ae-986b-1cf9208aca57.png)
+![Maison Levain bakery plan](assets/preview.png)
 
 ## Features
 
@@ -25,6 +25,8 @@ Interactive one-page tour of a fictional Paris bakery. The experience combines a
 maison-levain-final/
 ├── index.html
 ├── README.md
+├── assets/
+│   └── preview.png
 ├── css/
 │   ├── style.css
 │   ├── core.css
