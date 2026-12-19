@@ -1,0 +1,5 @@
+:root{--surface-radius:20px;--pill-radius:999px;--shadow-soft:0 10px 32px rgba(60,34,14,.12);--shadow-deep:0 14px 50px rgba(30,16,6,.30)}
+.site-shell{isolation:isolate}
+.scene-canvas{will-change:object-position,transform,filter}
+.site-interface{contain:layout style}
+.brand-mark,.view-switcher,.box-trigger,.intro-copy,.settings-panel,.minimap-card,.walk-hint,.room-navigation,.cinematic-transition,.basket-panel,.loading-screen{will-change:transform,opacity}

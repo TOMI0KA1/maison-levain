@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Maison Levain — Paris bakery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Figtree:wght@300..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app site-shell" id="app">
+  <img class="scene-canvas" id="scene" alt="Maison Levain scene" draggable="false" />
+  <div class="shade"></div>
+  <div class="pins scene-pins" id="pins"></div>
+  <div class="ui site-interface">
+    <button class="logo brand-mark" id="logo">Maison<br>Levain</button>
+    <nav class="tabs view-switcher"><button data-view="3d" class="active">3D view</button><button data-view="walk">Walk</button><button data-view="plan">Plan</button></nav>
+    <button class="box-btn box-trigger" id="boxBtn">Your box <span class="badge" id="badge">0</span></button>
+    <div class="copy intro-copy"><h1 id="heading">The plan</h1><p id="description">One door, four rooms. Pick a room and walk in.</p></div>
+    <div class="switches settings-panel" id="switches"></div>
+    <div class="minimap minimap-card" id="minimap"><img id="miniImg" alt="Bakery plan minimap"><svg viewBox="0 0 300 200"><path class="cone" d="M0 0 L-26 -46 A53 53 0 0 1 26 -46Z" transform="translate(150 112) rotate(0)"/><circle class="dot" cx="150" cy="112" r="8.5"/></svg></div>
+    <div class="hint walk-hint" id="hint"><span class="key">WASD</span>to walk. Drag to look around.</div>
+    <div class="chips room-navigation" id="chips"></div>
+  </div>
+  <div class="travel cinematic-transition" id="travel"><video id="travelVideo" muted playsinline preload="auto"></video><div class="travel-caption" id="travelCaption">Opening the way</div></div>
+  <div class="box-panel basket-panel" id="boxPanel"><button class="close" id="closeBox">×</button><h2>Your box</h2><p>A little something for the walk home.</p><div class="box-items" id="boxItems"><div class="box-empty">Nothing here yet. Tap a product to add it.</div></div><button class="add" style="width:100%" id="keepExploring">Keep exploring</button></div>
+  <div class="loader loading-screen" id="loader"><div class="loader-title">Maison Levain</div></div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
